@@ -1,0 +1,17 @@
+# Node modules (Frontend)
+hackthon/node_modules/
+hackthon/dist/
+hackthon/.env
+
+# Java/Spring Boot (Backend)
+glow_back/.gradle/
+glow_back/build/
+glow_back/bin/
+glow_back/out/
+glow_back/target/
+
+# IDE Files
+.vscode/
+.idea/
+*.iml
+.DS_Store

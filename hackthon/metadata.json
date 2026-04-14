@@ -1,0 +1,9 @@
+{
+  "name": "Glow Wear",
+  "description": "A premium, modern fashion platform for custom designs, shopping, and tailor connections with a luxury glowing aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
