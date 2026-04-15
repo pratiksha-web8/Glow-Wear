@@ -1,7 +1,7 @@
 # Node modules (Frontend)
-hackthon/node_modules/
-hackthon/dist/
-hackthon/.env
+glow_web/node_modules/
+glow_web/dist/
+glow_web/.env
 
 # Java/Spring Boot (Backend)
 glow_back/.gradle/
